@@ -33,9 +33,9 @@ Instead of the running the `Wsdl.call()` method you run the `Wsdl.setupRequest()
 | Info | Value | ||
 |---|---|---|---|
 |Name|Lightweight - Apex SOAP Util ||
-|Version|0.4.0-1||
-|**Managed** | `sf package install --wait 30 --security-type AllUsers --package 04tP3000001HJ8vIAG` | [Install in production](https://login.salesforce.com/packaging/installPackage.apexp?mgd=true&p0=04tP3000001HJ8vIAG) | [Install in Sandbox](https://test.salesforce.com/packaging/installPackage.apexp?mgd=true&p0=04tP3000001HJ8vIAG)|
-|**Unlocked**| `sf package install --wait 30 --security-type AllUsers --package 04tP3000001HJAXIA4` | [Install in production](https://login.salesforce.com/packaging/installPackage.apexp?p0=04tP3000001HJAXIA4)          | [Install in Sandbox](https://test.salesforce.com/packaging/installPackage.apexp?p0=04tP3000001HJAXIA4)|
+|Version|0.5.0-1||
+|**Managed** | `sf package install --wait 30 --security-type AllUsers --package 04tP3000002MFs5IAG` | [Install in production](https://login.salesforce.com/packaging/installPackage.apexp?mgd=true&p0=04tP3000002MFs5IAG) | [Install in Sandbox](https://test.salesforce.com/packaging/installPackage.apexp?mgd=true&p0=04tP3000002MFs5IAG)|
+|**Unlocked**| `sf package install --wait 30 --security-type AllUsers --package 04tP3000002MFvJIAW` | [Install in production](https://login.salesforce.com/packaging/installPackage.apexp?p0=04tP3000002MFvJIAW)          | [Install in Sandbox](https://test.salesforce.com/packaging/installPackage.apexp?p0=04tP3000002MFvJIAW)|
 |Github URL  | https://github.com/jfwberg/lightweight-soap-util        |
 
 ## Basic constructors

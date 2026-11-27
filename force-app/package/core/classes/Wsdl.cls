@@ -194,14 +194,18 @@ global virtual with sharing class Wsdl {
      */
     global Wsdl setApiVersion(String apiVersion){
 
-        // Validate the API version has the expected format
-        if(String.isBlank(apiVersion) || !Pattern.matches(Constant.VAL_API_VERSION_PATTERN, apiVersion)){
-            throw new SoapUtilException(
-                String.format(
-                    Wsdl.MSG_API_INVALID_API_VERSION_FORMAT,
-                    new String[]{Constant.VAL_DEFAULT_API_VERSION}
-                )
-            );
+        // Add support for "latest" as the API Version
+        if(apiVersion?.toLowerCase() != 'latest'){
+         
+            // Validate the API version has the expected format
+            if(String.isBlank(apiVersion) || !Pattern.matches(Constant.VAL_API_VERSION_PATTERN, apiVersion)){
+                throw new SoapUtilException(
+                    String.format(
+                        Wsdl.MSG_API_INVALID_API_VERSION_FORMAT,
+                        new String[]{Constant.VAL_DEFAULT_API_VERSION}
+                    )
+                );
+            }
         }
 
         // Set the API version

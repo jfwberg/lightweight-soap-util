@@ -1,8 +1,8 @@
 {
   "packageDirectories": [
     {
-      "versionName": "v64.0 - 0.4",
-      "versionNumber": "0.4.0.NEXT",
+      "versionName": "v64.0 - 0.5",
+      "versionNumber": "0.5.0.NEXT",
       "ancestorVersion": "HIGHEST",
       "path": "force-app/package",
       "default": true,
@@ -10,8 +10,8 @@
       "versionDescription": "A lightweight utility to call the synchronous methods of the SOAP APIs or any Org using the WSDLs. Included are the Metadata, Partner and Apex API."
     },
     {
-      "versionName": "v64.0 - 0.4",
-      "versionNumber": "0.4.0.NEXT",
+      "versionName": "v64.0 - 0.5",
+      "versionNumber": "0.5.0.NEXT",
       "path": "force-app/package",
       "default": false,
       "package": "Lightweight - SOAP Util (Unlocked)",
@@ -21,7 +21,7 @@
   "name": "lightweight-soap-util",
   "namespace": "soap",
   "sfdcLoginUrl": "https://login.salesforce.com",
-  "sourceApiVersion": "63.0",
+  "sourceApiVersion": "68.0",
   "packageAliases": {
     "Lightweight - SOAP Util": "0HoP300000000mPKAQ",
     "Lightweight - SOAP Util@0.1.0-2": "04tP3000000rqjdIAA",
@@ -32,6 +32,9 @@
     "Lightweight - SOAP Util (Unlocked)@0.1.0-1": "04tP3000000rqmrIAA",
     "Lightweight - SOAP Util (Unlocked)@0.2.0-1": "04tP3000000uO1FIAU",
     "Lightweight - SOAP Util (Unlocked)@0.3.0-1": "04tP30000014EwfIAE",
-    "Lightweight - SOAP Util (Unlocked)@0.4.0-1": "04tP3000001HJAXIA4"
+    "Lightweight - SOAP Util (Unlocked)@0.4.0-1": "04tP3000001HJAXIA4",
+    "Lightweight - SOAP Util@0.5.0-1": "04tP3000002MFs5IAG",
+    "Lightweight - SOAP Util@0.5.0-2": "04tP3000002MFthIAG",
+    "Lightweight - SOAP Util (Unlocked)@0.5.0-1": "04tP3000002MFvJIAW"
   }
 }

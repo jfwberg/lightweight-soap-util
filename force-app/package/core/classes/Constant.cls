@@ -8,7 +8,7 @@
 public with sharing class Constant {
     
     // SOAP Api setup variables
-    public static final String  VAL_DEFAULT_API_VERSION      = 'v64.0';
+    public static final String  VAL_DEFAULT_API_VERSION      = 'latest';
     public static final Integer VAL_DEFAULT_API_TIMEOUT      = 120000;
 
     // Standard Salesforce API format like v64.0
@@ -24,7 +24,7 @@ public with sharing class Constant {
 
     // Test constants
     public static final String VAL_TEST_NAMESPACE_NAME       = 'test_ns';
-    public static final String VAL_NAMESPACE                 = Test.isRunningTest() ? VAL_TEST_NAMESPACE_NAME : [SELECT NamespacePrefix FROM Organization LIMIT 1].NamespacePrefix;
+    public static final String VAL_NAMESPACE                 = Test.isRunningTest() ? VAL_TEST_NAMESPACE_NAME : [SELECT NamespacePrefix FROM Organization WITH SYSTEM_MODE LIMIT 1].NamespacePrefix;
 
     // Test messages
     public static final String MSG_TEST_UNEXPECTED_VALUE     = 'Unexpected value for assert';
