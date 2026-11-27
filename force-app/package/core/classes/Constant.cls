@@ -8,7 +8,7 @@
 public with sharing class Constant {
     
     // SOAP Api setup variables
-    public static final String  VAL_DEFAULT_API_VERSION      = 'latest';
+    public static final String  VAL_DEFAULT_API_VERSION      = 'v68.0';
     public static final Integer VAL_DEFAULT_API_TIMEOUT      = 120000;
 
     // Standard Salesforce API format like v64.0
